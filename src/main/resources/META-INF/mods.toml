@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="PolyForm Noncommercial 1.0.0"
+
+[[mods]]
+modId="controleremorphed"
+version="1.0.0"
+displayName="Controle no ReMorphed"
+authors="Master-osVetnik"
+displayURL="https://github.com/Master-osVetnik/ControleRemorphed"
+description='''Permite rolar o menu de transformações do ReMorphed com o analógico do controle (Controllable).'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.controleremorphed]]
+modId="controllable"
+mandatory=true
+versionRange="[0.21,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.controleremorphed]]
+modId="remorphed"
+mandatory=true
+versionRange="[4,)"
+ordering="AFTER"
+side="CLIENT"

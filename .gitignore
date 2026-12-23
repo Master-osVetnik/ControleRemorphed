@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+.idea/
+.vscode/
+*.iml
+
+# Mods de outros autores, usados só para compilar (ver README)
+libs/*.jar
